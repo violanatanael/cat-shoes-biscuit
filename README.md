@@ -16,4 +16,10 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py
 
 Writes the line above to `out/entry.txt` (134 characters, limit 159).
 
+## Why this line
+
+Biscuit is not sitting on the shoes, he is running a negotiation. Both
+shoes at 8:41, a stare through the soul, and release priced at exactly
+one pile of warm laundry.
+
 MIT licensed.
