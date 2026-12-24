@@ -28,4 +28,5 @@ def write_entry() -> Path:
 
 
 if __name__ == "__main__":
-    write_entry()
+    written = write_entry()
+    print(f"wrote {written} ({len(ENTRY_LINE)} characters)")
